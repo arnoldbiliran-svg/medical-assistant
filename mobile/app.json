@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Medical Assistant",
+    "slug": "medical-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to photograph prescriptions and medical documents for interpretation.",
+        "NSPhotoLibraryUsageDescription": "Used to select existing photos of prescriptions and medical documents."
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE"],
+      "package": "com.arnoldbiliran.medicalassistant"
+    }
+  }
+}
